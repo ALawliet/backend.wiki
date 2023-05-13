@@ -9,4 +9,4 @@ there is @OneToMany and @ManyToOne, etc. support
 
 RepositoryRestConfigurer - disable certain methods e.g. if you wanted to make read-only 
 
-@CrossOrigin for JPA
+@CrossOrigin for JPA so the client can call the server API
