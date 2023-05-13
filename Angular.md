@@ -2,6 +2,12 @@
 2. html component
 3. css styles
 
+```
+ng generate class
+ng generate component
+ng generate service
+```
+
 *ngFor, *ngIf, *ngSwitch, *ngStyle
 
 currency | data | decimal
