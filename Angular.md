@@ -16,3 +16,30 @@ constructor(public sku: string,
 use Angular service to call REST APIs
 
 REST client provided by Angular: HttpClient
+
+@Injectable: you can use this service anywhere in the Angular application (other classes/components)
+
+```typescript
+@Injectable({
+  providedIn: 'root'
+})
+
+export class ProductService {
+
+private baseUrl = 'http://localhost:8080/api/products';
+
+constructor(private httpClient: HttpClient) { }
+
+getProductList(): Observable<Product[]> {
+  return this.httpClient.get<GetResponse>(this.baseUrl).pipe(
+    map(response => response._embedded.products)
+  );
+}
+}
+
+interface GetResponse {
+  _embedded: {
+    products: Product[];
+  }
+}
+```
