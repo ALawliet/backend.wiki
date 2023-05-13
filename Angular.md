@@ -5,3 +5,10 @@
 *ngFor, *ngIf, *ngSwitch, *ngStyle
 
 currency | data | decimal
+
+there is a constructor shorthand
+```typescript
+constructor(public sku: string,
+            public name: string
+)
+```
