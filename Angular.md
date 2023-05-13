@@ -12,3 +12,7 @@ constructor(public sku: string,
             public name: string
 )
 ```
+
+use Angular service to call REST APIs
+
+REST client provided by Angular: HttpClient
