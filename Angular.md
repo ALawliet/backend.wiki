@@ -76,3 +76,8 @@ get param from route:
 ```typescript
 this.route.snapshot.paramMap.has('id')
 ```
+
+```typescript
+<input #myInput type="text"
+  (keyup.enter)="doMyCustomWork(myInput.value)" />
+```
