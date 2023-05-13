@@ -21,3 +21,4 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
   Page<Product> findByCategoryId(@Param("id") Long id, Pageable pageable);
 }
 ```
+or @Query for fancy custom queries
