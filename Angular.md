@@ -83,3 +83,5 @@ this.route.snapshot.paramMap.has('id')
 ```
 
 ngb-pagination
+[()] is 2-way data binding (component updates UI + UI updates component)
+[] is 1-way data binding (component updates UI)
