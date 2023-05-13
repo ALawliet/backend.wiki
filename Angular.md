@@ -6,7 +6,7 @@
 
 currency | data | decimal
 
-there is a constructor shorthand
+there is a constructor shorthand for classes that assigns and creates getter/setter for constructor
 ```typescript
 constructor(public sku: string,
             public name: string
