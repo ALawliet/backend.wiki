@@ -6,3 +6,5 @@ there is @OneToMany and @ManyToOne, etc. support
 
 1. create entity
 2. create dao repository
+
+RepositoryRestConfigurer - disable certain methods e.g. if you wanted to make read-only 
