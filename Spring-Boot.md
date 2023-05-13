@@ -4,7 +4,7 @@ Spring Data REST - autogens @RestController and @GetMapping to provide basic CRU
 
 there is @OneToMany and @ManyToOne, etc. support
 
-1. create entity
+1. create entity: involves mapping to database table, defining relationships
 2. create dao repository
 
 RepositoryRestConfigurer - disable certain methods e.g. if you wanted to make read-only 
