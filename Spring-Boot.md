@@ -16,6 +16,8 @@ query methods based on naming conventions:
 - readBy
 - queryBy
 e.g.
-```
-Page<Product> findByCategoryId(@Param("id") Long id, Pageable pageable);
+```typescript
+public interface ProductRepository extends JpaRepository<Product, Long> {
+  Page<Product> findByCategoryId(@Param("id") Long id, Pageable pageable);
+}
 ```
