@@ -70,3 +70,9 @@ export class ProductListComponent implements OnInit {
 }
 
 ```
+
+
+get param from route:
+```typescript
+this.route.snapshot.paramMap.has('id')
+```
