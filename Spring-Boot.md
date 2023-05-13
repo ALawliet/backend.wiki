@@ -1,0 +1,8 @@
+Lombok - @Data type autogens getters/setters to reduce boilerplate
+
+Spring Data REST - autogens @RestController and @GetMapping to provide basic CRUD operations + paging + sorting
+
+there is @OneToMany and @ManyToOne, etc. support
+
+1. create entity
+2. create dao repository
