@@ -22,3 +22,7 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
 }
 ```
 or @Query for fancy custom queries
+
+to expose entity ids:
+- autowire EntityManager to RepositoryRestConfigurer
+- add it to the config
