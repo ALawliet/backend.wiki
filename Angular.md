@@ -81,3 +81,5 @@ this.route.snapshot.paramMap.has('id')
 <input #myInput type="text"
   (keyup.enter)="doMyCustomWork(myInput.value)" />
 ```
+
+ngb-pagination
