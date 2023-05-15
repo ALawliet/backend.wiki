@@ -8,3 +8,9 @@ payment method type
 amount
 currency
 ```
+
+1. click purchase button
+2. create PaymentIntent
+3. stripe returns new PaymentIntent includes client_secret
+4. call stripe.confirmCardPayment
+5. pass credit card details and client_secret
