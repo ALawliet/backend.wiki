@@ -88,3 +88,12 @@ ngb-pagination
 [pageSize] is 1-way data binding (component updates UI)
 (pageChange) is event binding
 ```
+
+```
+CartStatusComponent is Observer
+CartService is Observable
+```
+1. CartStatusComponent subscribes for events
+2. ProductListComponent fires addToCart to CartService
+3. CartService publish events to all subscribers
+4. CartStatusComponent updates UI for total price and quantity
