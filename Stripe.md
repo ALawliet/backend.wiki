@@ -14,9 +14,11 @@ currency
 3. stripe returns new PaymentIntent includes client_secret
 4. call stripe.confirmCardPayment
 5. pass credit card details and client_secret
+```
 
 PaymentInfo
 ````
-amount
+amount - use int because it uses the smallest denom e.g. USD is cents so 12.54 = 1254 cents
 currency
 ```
+
