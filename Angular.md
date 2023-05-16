@@ -97,3 +97,9 @@ CartService is Observable
 2. ProductListComponent fires addToCart to CartService
 3. CartService publish events to all subscribers
 4. CartStatusComponent updates UI for total price and quantity
+
+```
+totalPrice: Subject<number>
+totalQuantity: Subject<number>
+```
+Subject is a subclass of Observable to fire events on that data with .next
