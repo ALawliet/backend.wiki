@@ -23,3 +23,7 @@ amount - use int because it uses the smallest denom e.g. USD is cents so 12.54 =
 currency
 ```
 
+```
+@Value
+@Transactional
+```
