@@ -18,7 +18,7 @@ currency
 ```
 
 PaymentInfo
-````
+```
 amount - use int because it uses the smallest denom e.g. USD is cents so 12.54 = 1254 cents
 currency
 ```
