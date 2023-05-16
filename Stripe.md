@@ -14,3 +14,9 @@ currency
 3. stripe returns new PaymentIntent includes client_secret
 4. call stripe.confirmCardPayment
 5. pass credit card details and client_secret
+
+PaymentInfo
+````
+amount
+currency
+```
