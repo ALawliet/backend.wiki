@@ -9,6 +9,7 @@ amount
 currency
 ```
 
+```
 1. click purchase button
 2. create PaymentIntent
 3. stripe returns new PaymentIntent includes client_secret
