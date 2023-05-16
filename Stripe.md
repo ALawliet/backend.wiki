@@ -27,3 +27,5 @@ currency
 @Value
 @Transactional
 ```
+
+confirm the card payment with the method and customer info 
