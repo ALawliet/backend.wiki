@@ -1,10 +1,8 @@
-framework: JUnit5
-
-mocks: Mockk, Mockito
-
-assertions: AssertJ, Hamcrest
-
-AWS: aws-lambda-java-tests
+- framework: JUnit5
+- mocks: Mockk, Mockito
+- assertions: AssertJ, Hamcrest
+- AWS: aws-lambda-java-tests
+- test coverage report: Jacoco
 
 things to mock:
 - data access, databases
