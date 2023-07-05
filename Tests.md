@@ -68,3 +68,7 @@ public void testLoadEventBridgeEvent(ScheduledEvent event) {}
 
 https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
 - Mockito
+
+# SAM
+https://www.youtube.com/watch?v=AUQRyl1SNcU&ab_channel=BeABetterDev
+
