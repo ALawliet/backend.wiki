@@ -10,6 +10,12 @@ https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/s
 - AWS: aws-lambda-java-tests, aws-junit5
 - test coverage report: Jacoco
 
+what to test:
+- mock trigger
+- that lambda handler is called
+- that business logic is called
+- validate business logic output
+
 things to mock:
 - data access, databases
 - external services we didn't write
