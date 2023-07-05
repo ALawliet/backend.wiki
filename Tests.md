@@ -70,6 +70,8 @@ https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
 - Mockito
 
 # SAM
+requires Docker
+
 https://www.youtube.com/watch?v=AUQRyl1SNcU&ab_channel=BeABetterDev
 - just AWS::Serverless construct 
 - template.yaml with different setups for regular lambda function, from APIGW, SNS, etc. 
