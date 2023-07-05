@@ -29,7 +29,7 @@ https://www.youtube.com/watch?v=s6idLikuovc&ab_channel=BrandanJones
 
 # lambdas
 
-https://www.youtube.com/watch?v=Mu0mWa6th4c&t=697s&ab_channel=JamesEastham
+https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
 
 https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 - aws-lambda-java-tests
