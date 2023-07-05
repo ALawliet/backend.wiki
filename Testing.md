@@ -7,6 +7,8 @@ people seem to recommend
   - if just ddb, can use ddb local
 - then use infra as code to deploy to an AWS test environment and integration test there with real resources
 
+https://aws.amazon.com/blogs/opensource/testing-aws-lambda-functions-written-in-java/
+
 https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html
 
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-using-automated-tests.html
