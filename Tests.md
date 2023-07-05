@@ -64,11 +64,6 @@ https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 public void testLoadEventBridgeEvent(ScheduledEvent event) {}
 ```
 
-# java 
-
-https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
-- Mockito
-
 # SAM
 - requires Docker
 - uses CloudFormation, so it looks similar to their templates 
