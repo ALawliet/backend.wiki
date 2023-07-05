@@ -1,3 +1,9 @@
+https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html
+
+https://aws.amazon.com/blogs/devops/unit-testing-aws-lambda-with-python-and-mock-aws-services/
+
+https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-cdk-testing.html
+
 - framework: JUnit5
 - mocks: Mockk, Mockito
 - assertions: AssertJ, Hamcrest
@@ -8,7 +14,8 @@ things to mock:
 - data access, databases
 - external services we didn't write
 - stuff on the cloud
-- AWS services/events 
+- AWS services/events like SQS, S3
+- event json templates
 
 # kotlin
 https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
