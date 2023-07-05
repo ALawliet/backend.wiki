@@ -20,3 +20,11 @@ https://phauer.com/2018/best-practices-unit-testing-kotlin/
   - Equals Assertions
   - Creation Helper
   - `@ParameterizedTest`
+
+https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
+
+# lambdas
+
+https://www.youtube.com/watch?v=Mu0mWa6th4c&t=697s&ab_channel=JamesEastham
+
+https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
