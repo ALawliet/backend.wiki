@@ -87,4 +87,5 @@ https://www.youtube.com/watch?v=ku80wC3QqwQ&ab_channel=BeABetterDev
 ```bash
 sam local invoke -t ./cdk.out/CdkLambdaLocalStack.template.json
 sam local generate-event sns notification
+sam local invoke -t ./cdk.out/CdkLambdaLocalStack.template.json -e ./events/sns_event.json
 ```
