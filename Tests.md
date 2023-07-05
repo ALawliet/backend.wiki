@@ -1,3 +1,6 @@
+- JUnit5
+- Mockk/Mockito
+
 # kotlin
 https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
 - Fast
