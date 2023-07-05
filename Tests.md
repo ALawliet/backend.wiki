@@ -1,7 +1,7 @@
 - framework: JUnit5
 - mocks: Mockk, Mockito
 - assertions: AssertJ, Hamcrest
-- AWS: aws-lambda-java-tests
+- AWS: aws-lambda-java-tests, aws-junit5
 - test coverage report: Jacoco
 
 things to mock:
