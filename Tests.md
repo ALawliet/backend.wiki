@@ -39,7 +39,7 @@ https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 ```java
 @ParameterizedTest
 @Event(value = "event.json", type = ScheduledEvent.class)
-public void testLoadEventBridgeEvent(ScheduledEvent event)
+public void testLoadEventBridgeEvent(ScheduledEvent event) {}
 ```
 
 # java 
