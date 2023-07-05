@@ -4,6 +4,8 @@ https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/s
 
 https://openupthecloud.com/how-to-test-aws-lambda/
 
+https://medium.com/assertqualityassurance/aws-lambda-integration-test-easier-than-you-might-think-a66a9d600916
+
 https://aws.amazon.com/blogs/devops/unit-testing-aws-lambda-with-python-and-mock-aws-services/
 
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-cdk-testing.html
