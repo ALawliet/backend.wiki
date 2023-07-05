@@ -6,9 +6,7 @@ https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
 - Self-validating
 - Timely
 
-https://www.youtube.com/watch?v=RX_g65J14H0&ab_channel=JetBrains
-
-https://phauer.com/2018/best-practices-unit-testing-kotlin/
+https://www.youtube.com/watch?v=RX_g65J14H0&ab_channel=JetBrains, https://phauer.com/2018/best-practices-unit-testing-kotlin/
 - JUnit5
   - `@TestInstance(PER_CLASS)`
 - Naming (Backticks), Grouping (Nested)
