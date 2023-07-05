@@ -119,6 +119,8 @@ sam local generate-event sns notification
 sam local invoke -t ./cdk.out/CdkLambdaLocalStack.template.json -e ./events/sns_event.json
 ```
 
+https://www.youtube.com/watch?v=fEZE3rm8Ma8&ab_channel=TravisMedia
+
 # LocalStack
 https://www.youtube.com/watch?v=ATo19E6oegE&ab_channel=DevOpsJourney
 - can't actually use the resources, emulation only for creating them, for testing things like infra as code and aws cli tools
