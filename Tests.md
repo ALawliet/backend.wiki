@@ -38,6 +38,8 @@ https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
   - data access
 - @ParameterizedTest, @Event for APIGatewayProxyRequest
 - can use mocks to simulate throwing exceptions
+- can use debugger on code while test runs to step through business logic locally
+- SAM local `sam build` runs the unit tests
 ```java
 ArgumentCaptor<Product> productArgumentCaptor = ArgumentCaptor.forClass(Product.class);
 Mockito.verify(testDataAccessClient).StoreProduct(productArgumentCaptor.capture());
