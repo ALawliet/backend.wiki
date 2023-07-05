@@ -6,7 +6,7 @@ https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/s
 
 - framework: JUnit5
 - mocks: Mockk, Mockito
-- assertions: AssertJ, Hamcrest
+- assertions: AssertJ, Hamcrest, Kotest
 - AWS: aws-lambda-java-tests, aws-junit5
 - test coverage report: Jacoco
 
