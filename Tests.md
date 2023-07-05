@@ -33,6 +33,10 @@ https://www.youtube.com/watch?v=RX_g65J14H0&ab_channel=JetBrains, https://phauer
   - @ParameterizedTest
 
 https://www.youtube.com/watch?v=s6idLikuovc&ab_channel=BrandanJones
+- it's too complicated -> it's your code, not the test!
+- it interacts with external data -> used Mocked objects, create an object and tell it how to behave when used in the test
+- it calls something outside (a REST endpoint, external service, or something we don't control) -> use verify
+  - verify something was called, with a certain set of parameters, x amount of times
 
 # lambdas
 
