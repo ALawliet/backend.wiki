@@ -37,6 +37,7 @@ https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
 - unit test should have no external dependencies, mock those
   - data access
 - @ParameterizedTest, @Event for APIGatewayProxyRequest
+- can use mocks to simulate throwing exceptions
 ```java
 ArgumentCaptor<Product> productArgumentCaptor = ArgumentCaptor.forClass(Product.class);
 Mockito.verify(testDataAccessClient).StoreProduct(productArgumentCaptor.capture());
