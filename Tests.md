@@ -72,8 +72,7 @@ https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
 # SAM
 - requires Docker
 - uses CloudFormation, so it looks similar to their templates 
-- creates an S3 bucket to store artifacts
-- 
+- creates an S3 bucket to store artifacts 
 
 https://www.youtube.com/watch?v=AUQRyl1SNcU&ab_channel=BeABetterDev
 - just AWS::Serverless construct 
