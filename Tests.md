@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
 - unit test locally, test everything else in the cloud
 - unit test should have no external dependencies, mock those
   - data access
-- @ParameterizedTest, Event 
+- @ParameterizedTest, @Event 
 
 https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 - aws-lambda-java-tests
