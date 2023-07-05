@@ -70,7 +70,8 @@ https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
 - Mockito
 
 # SAM
-requires Docker
+- requires Docker
+- uses CloudFormation, so it looks similar to their templates 
 
 https://www.youtube.com/watch?v=AUQRyl1SNcU&ab_channel=BeABetterDev
 - just AWS::Serverless construct 
