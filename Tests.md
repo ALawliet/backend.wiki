@@ -26,7 +26,7 @@ https://www.youtube.com/watch?v=RX_g65J14H0&ab_channel=JetBrains, https://phauer
 - Data Classes FTW
   - Equals Assertions
   - Creation Helper
-  - `@ParameterizedTest`
+  - @ParameterizedTest
 
 https://www.youtube.com/watch?v=s6idLikuovc&ab_channel=BrandanJones
 
@@ -34,6 +34,9 @@ https://www.youtube.com/watch?v=s6idLikuovc&ab_channel=BrandanJones
 
 https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
 - unit test locally, test everything else in the cloud
+- unit test should have no external dependencies, mock those
+  - data access
+- @ParameterizedTest, Event 
 
 https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 - aws-lambda-java-tests
