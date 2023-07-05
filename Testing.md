@@ -12,7 +12,8 @@ https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/s
 
 what to test:
 - mock trigger
-- that lambda handler is called
+- that lambda handler is called with an input
+  - input should use data class and @ParameterizedTest
 - that business logic is called
 - validate business logic output
 
