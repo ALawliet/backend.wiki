@@ -25,6 +25,7 @@ https://www.youtube.com/watch?v=RX_g65J14H0&ab_channel=JetBrains, https://phauer
 https://www.youtube.com/watch?v=Mu0mWa6th4c&t=697s&ab_channel=JamesEastham
 
 https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
+- aws-lambda-java-tests
 
 # java 
 
