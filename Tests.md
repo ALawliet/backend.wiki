@@ -35,6 +35,7 @@ https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 - aws-lambda-java-tests
   - allows simulating different triggers using event.json files: SQS, S3, Cloudwatch
   - make an event where you have the message in detail, another one where you're missing the message, etc. 
+  - `ScheduledEvent event = eventLoader.loadScheduledEvent("event.json")`  
 
 # java 
 
