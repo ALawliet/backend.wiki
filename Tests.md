@@ -6,6 +6,12 @@ assertions: AssertJ, Hamcrest
 
 AWS: aws-lambda-java-tests
 
+things to mock:
+- data access, databases
+- external services we didn't write
+- stuff on the cloud
+- AWS services/events 
+
 # kotlin
 https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
 - Fast
