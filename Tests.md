@@ -33,7 +33,7 @@ https://www.youtube.com/watch?v=s6idLikuovc&ab_channel=BrandanJones
 # lambdas
 
 https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
-- unit test locally, test everything else in the cloud
+- unit test locally, test everything else in the cloud with actual cloud resources for more complicated stuff 
 - unit test should have no external dependencies, mock those
   - data access
 - @ParameterizedTest, @Event for APIGatewayProxyRequest
