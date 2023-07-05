@@ -9,6 +9,7 @@ https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/s
 - assertions: AssertJ, Hamcrest, Kotest
 - AWS: aws-lambda-java-tests, aws-junit5
 - test coverage report: Jacoco
+- test against real database: Testcontainers
 
 what to test:
 - mock trigger
