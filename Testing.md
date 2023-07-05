@@ -1,5 +1,7 @@
 https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html
 
+https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-using-automated-tests.html
+
 https://aws.amazon.com/blogs/devops/unit-testing-aws-lambda-with-python-and-mock-aws-services/
 
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-cdk-testing.html
