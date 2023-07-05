@@ -23,6 +23,7 @@ things that can be tested locally:
 
 things that may pass locally but fail on the cloud:
 - cloud config
+- service limitations
 
 # kotlin
 https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
