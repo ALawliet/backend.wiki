@@ -4,6 +4,7 @@ people seem to recommend
 - run AWS locally
   - can use LocalStack to test infra as code and cli tools, or as a more realistic mock with mini AWS services running locally
   - if just SQS/SNS, can use goaws
+  - if just ddb, can use ddb local
 - then use infra as code to deploy to an AWS test environment and integration test there with real resources
 
 https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html
