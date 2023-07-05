@@ -71,7 +71,8 @@ https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
 
 # SAM
 https://www.youtube.com/watch?v=AUQRyl1SNcU&ab_channel=BeABetterDev
-- template.yaml with different setups for regular lambda function, from APIGW, etc. 
+- serverless construct 
+- template.yaml with different setups for regular lambda function, from APIGW, SNS, etc. 
 ```bash
 sam local invoke -e ./lambda/lambda_event.json LambdaDemoFunction
 ```
