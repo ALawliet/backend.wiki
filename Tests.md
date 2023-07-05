@@ -83,5 +83,4 @@ sam local invoke -e ./lambda/lambda_event.json LambdaDemoFunction
 ```
 
 https://www.youtube.com/watch?v=ku80wC3QqwQ&ab_channel=BeABetterDev
-- with CDK
-- 
+- with CDK, which spits out CF, so it's a matter of if you want to write a SAM yaml template or CDK in your language
