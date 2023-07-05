@@ -17,6 +17,13 @@ things to mock:
 - AWS services/events like SQS, S3
 - event json templates
 
+things that can be tested locally:
+- isolated business logic
+- that things get called
+
+things that may fail when tested locally:
+- cloud config
+
 # kotlin
 https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
 - Fast
