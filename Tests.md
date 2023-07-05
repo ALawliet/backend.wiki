@@ -71,8 +71,12 @@ https://www.youtube.com/watch?v=MztH6vkeFVk&ab_channel=AneeshMistry
 
 # SAM
 https://www.youtube.com/watch?v=AUQRyl1SNcU&ab_channel=BeABetterDev
-- serverless construct 
+- just AWS::Serverless construct 
 - template.yaml with different setups for regular lambda function, from APIGW, SNS, etc. 
 ```bash
 sam local invoke -e ./lambda/lambda_event.json LambdaDemoFunction
 ```
+
+https://www.youtube.com/watch?v=ku80wC3QqwQ&ab_channel=BeABetterDev
+- with CDK
+- 
