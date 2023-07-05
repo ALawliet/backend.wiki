@@ -21,7 +21,7 @@ things that can be tested locally:
 - isolated business logic
 - that things get called
 
-things that may fail when tested locally:
+things that may pass locally but fail on the cloud:
 - cloud config
 
 # kotlin
