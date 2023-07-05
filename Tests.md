@@ -28,6 +28,7 @@ https://www.youtube.com/watch?v=Mu0mWa6th4c&t=697s&ab_channel=JamesEastham
 
 https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 - aws-lambda-java-tests
+  - allows simulating different triggers: SQS, S3, Cloudwatch
 
 # java 
 
