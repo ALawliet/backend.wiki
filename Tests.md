@@ -1,5 +1,7 @@
 - JUnit5
-- Mockk/Mockito
+- Mockk, Mockito
+- AssertJ, Hamcrest
+- aws-lambda-java-tests
 
 # kotlin
 https://www.youtube.com/watch?v=fLVUlJ-i_Qs&ab_channel=thenewboston
