@@ -1,6 +1,6 @@
 people seem to recommend
 - unit test what you can, business logic, that things get called, you can mock AWS events and services
-- to hit lambdas locally, use SAM local. it can also generate event templates
+- to hit lambdas locally, use SAM local or Serverless Offline. SAM local seems more popular, it can also generate event templates
 - can use LocalStack to test infra as code 
 - then use infra as code to deploy to an AWS test environment and integration test there with real resources
 
