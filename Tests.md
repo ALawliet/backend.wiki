@@ -33,6 +33,7 @@ https://www.youtube.com/watch?v=s6idLikuovc&ab_channel=BrandanJones
 # lambdas
 
 https://www.youtube.com/watch?v=Mu0mWa6th4c&ab_channel=JamesEastham
+- unit test locally, test everything else in the cloud
 
 https://www.youtube.com/watch?v=RienImDKxlo&ab_channel=DiegoPacheco
 - aws-lambda-java-tests
