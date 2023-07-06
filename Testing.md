@@ -138,9 +138,15 @@ https://www.youtube.com/watch?v=aNCPy803rkI&t=576s&ab_channel=CodingSimplified
 # LocalStack
 https://www.youtube.com/watch?v=ATo19E6oegE&ab_channel=DevOpsJourney
 
-can use SAM local/CDK to deploy to LocalStack to test IaC locally instead of cloud
+https://www.youtube.com/watch?v=SYCeM-Q6nRs&t=2s&pp=ygUObG9jYWxzdGFjayBjZGs%3D
 
 # TestContainers
 is more of a standard for using containers in JUnit, so should probably use this instead of localstack-utils
 
 https://www.freecodecamp.org/news/integration-testing-using-junit-5-testcontainers-with-springboot-example/
+
+# IaC
+https://www.youtube.com/watch?v=3_sqr0G9zb0&t=260s&pp=ygUObG9jYWxzdGFjayBjZGs%3D
+- can use SAM local/CDK to deploy to LocalStack to test IaC locally instead of cloud
+
+https://www.youtube.com/watch?v=eszNbLXoaGQ&pp=ygUObG9jYWxzdGFjayBjZGs%3D
