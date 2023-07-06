@@ -137,7 +137,8 @@ https://www.youtube.com/watch?v=aNCPy803rkI&t=576s&ab_channel=CodingSimplified
 
 # LocalStack
 https://www.youtube.com/watch?v=ATo19E6oegE&ab_channel=DevOpsJourney
-- can't actually use the resources, emulation only for creating them, for testing things like infra as code and aws cli tools
 
 # TestContainers
+is more of a standard for using containers in JUnit, so should probably use this instead of localstack-utils
+
 https://www.freecodecamp.org/news/integration-testing-using-junit-5-testcontainers-with-springboot-example/
