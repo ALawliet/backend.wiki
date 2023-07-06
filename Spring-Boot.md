@@ -26,3 +26,5 @@ or @Query for fancy custom queries
 to expose entity ids:
 - autowire EntityManager to RepositoryRestConfigurer
 - add it to the config
+
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
