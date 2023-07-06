@@ -28,3 +28,5 @@ to expose entity ids:
 - add it to the config
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+
+@Profile
