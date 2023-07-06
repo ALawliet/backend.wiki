@@ -157,6 +157,8 @@ https://www.youtube.com/watch?v=3_sqr0G9zb0&t=260s&pp=ygUObG9jYWxzdGFjayBjZGs%3D
 https://www.youtube.com/watch?v=eszNbLXoaGQ&pp=ygUObG9jYWxzdGFjayBjZGs%3D
 
 https://aws.amazon.com/blogs/compute/better-together-aws-sam-and-aws-cdk/
-- CF/SAM template -> AWS SAM CLI
-- CDK -> AWS SAM CLI
--                                  ... -> LocalStack
+```
+CF/SAM template -> AWS SAM CLI
+CDK -> AWS SAM CLI
+                               -> LocalStack
+```
