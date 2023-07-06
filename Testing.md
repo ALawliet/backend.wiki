@@ -155,3 +155,8 @@ https://www.youtube.com/watch?v=3_sqr0G9zb0&t=260s&pp=ygUObG9jYWxzdGFjayBjZGs%3D
 - can use SAM local/CDK to deploy to LocalStack to test IaC locally instead of cloud
 
 https://www.youtube.com/watch?v=eszNbLXoaGQ&pp=ygUObG9jYWxzdGFjayBjZGs%3D
+
+https://aws.amazon.com/blogs/compute/better-together-aws-sam-and-aws-cdk/
+- CF/SAM template -> AWS SAM CLI
+- CDK -> AWS SAM CLI
+-                                  ... -> LocalStack
