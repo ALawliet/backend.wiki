@@ -24,11 +24,13 @@ https://aws.amazon.com/blogs/devops/unit-testing-aws-lambda-with-python-and-mock
 https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-cdk-testing.html
 
 - framework: JUnit5
-- mocks: Mockk, Mockito
+- mocks
+  - Java -> Mockito
+  - Kotlin -> Mockk
 - assertions: AssertJ, Hamcrest, Kotest
 - AWS: aws-lambda-java-tests, aws-junit5
 - test coverage report: Jacoco
-- test against real database: Testcontainers
+- test against real database and mock AWS: Testcontainers, Localstack
 
 what to test:
 - mock trigger
@@ -134,6 +136,9 @@ https://www.youtube.com/watch?v=HsQ9OwKA79s&t=908s&pp=ygUHbW9ja2l0bw%3D%3D
 https://www.youtube.com/watch?v=MztH6vkeFVk&t=167s&ab_channel=AneeshMistry
 
 https://www.youtube.com/watch?v=aNCPy803rkI&t=576s&ab_channel=CodingSimplified
+
+# aws-lambda-java-tests
+https://aws.amazon.com/blogs/opensource/testing-aws-lambda-functions-written-in-java/
 
 # LocalStack
 https://www.youtube.com/watch?v=ATo19E6oegE&ab_channel=DevOpsJourney
