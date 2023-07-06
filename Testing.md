@@ -167,3 +167,6 @@ https://www.playingaws.com/posts/how-to-create-serverless-applications-with-cdk-
 - CDK to build local lambdas
 - SAM to test invoke against them
 - spin up local DDB in Docker
+
+https://fourco.nl/blogs/speeding-up-lambda-development/
+- SAM Accelerate avoids deploying the whole application through CF for small changes of code
