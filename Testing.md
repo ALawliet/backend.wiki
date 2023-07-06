@@ -171,4 +171,4 @@ https://www.playingaws.com/posts/how-to-create-serverless-applications-with-cdk-
 https://fourco.nl/blogs/speeding-up-lambda-development/
 - SAM Accelerate avoids deploying the whole application through CF for small changes of code
 
-https://beabetterdev.com/2022/05/06/how-to-test-your-aws-lambda-function-locally-with-cdk/#:~:text=You%20can%20use%20SAM%20and,be%20generated%20locally%20using%20SAM.
+https://beabetterdev.com/2022/05/06/how-to-test-your-aws-lambda-function-locally-with-cdk/#:~:text=You%20can%20use%20SAM%20and,be%20generated%20locally%20using%20SAM
