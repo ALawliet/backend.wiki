@@ -138,6 +138,8 @@ https://www.youtube.com/watch?v=aNCPy803rkI&t=576s&ab_channel=CodingSimplified
 # LocalStack
 https://www.youtube.com/watch?v=ATo19E6oegE&ab_channel=DevOpsJourney
 
+can use SAM local/CDK to deploy to LocalStack to test IaC locally instead of cloud
+
 # TestContainers
 is more of a standard for using containers in JUnit, so should probably use this instead of localstack-utils
 
