@@ -30,3 +30,5 @@ to expose entity ids:
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 
 @Profile
+
+https://stackoverflow.com/questions/6827752/whats-the-difference-between-component-repository-service-annotations-in
