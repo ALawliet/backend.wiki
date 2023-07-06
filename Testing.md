@@ -162,3 +162,8 @@ CF/SAM template -> AWS SAM CLI
 CDK -> AWS SAM CLI
                                -> LocalStack
 ```
+
+https://www.playingaws.com/posts/how-to-create-serverless-applications-with-cdk-and-sam/
+- CDK to build local lambdas
+- SAM to test invoke against them
+- spin up local DDB in Docker
