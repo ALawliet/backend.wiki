@@ -132,5 +132,10 @@ https://www.youtube.com/watch?v=fEZE3rm8Ma8&ab_channel=TravisMedia
 https://www.youtube.com/watch?v=ATo19E6oegE&ab_channel=DevOpsJourney
 - can't actually use the resources, emulation only for creating them, for testing things like infra as code and aws cli tools
 
+# Mockito
+https://www.youtube.com/watch?v=HsQ9OwKA79s&t=908s&pp=ygUHbW9ja2l0bw%3D%3D
 
+https://www.youtube.com/watch?v=MztH6vkeFVk&t=167s&ab_channel=AneeshMistry
+
+https://www.youtube.com/watch?v=aNCPy803rkI&t=576s&ab_channel=CodingSimplified
 
