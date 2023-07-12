@@ -32,9 +32,16 @@ code: aws_lambda.Code.fromEcrImage(
           }
         )
 ```
+
+https://www.define.run/posts/cdk-not-updating-lambda/
+
 - S3 file key
 ```js
+const fn = new lambda.Function(this, 'MyFunction', {
+  runtime: lambda.Runtime.NODEJS_14_X,
+  handler: 'handler.hello',
   code: lambda.Code.fromBucket(bucket, process.env.RELEASE_FILE)
+})
 ```
 ```sh
 RELEASE_FILE="my-function/3badf1b7.zip" cdk diff --all
