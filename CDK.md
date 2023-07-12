@@ -104,3 +104,5 @@ export BITBUCKET_COMMIT_SHORT=$(git log --pretty=format:'%h' -n 1)
             deploymentConfig: codedeploy.LambdaDeploymentConfig.LINEAR_10PERCENT_EVERY_1MINUTE,
         });
 ```
+
+https://www.tecracer.com/blog/2021/04/cdk-lambda-deployment-takes-about-a-minute-how-about-sub-second-function-code-deployment.html
