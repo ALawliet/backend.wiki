@@ -16,6 +16,7 @@ https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_lambda-readme.html
 - Read the S3 file key from environment variables
 - ! Add the code version as an env var that is passed to the Lambda function (personal favorite)
 - Pass version options to lambda.Function
+- update description
 
 ```js
 code: aws_lambda.Code.fromEcrImage(
@@ -84,3 +85,22 @@ export BITBUCKET_COMMIT_SHORT="${BITBUCKET_COMMIT::7}"
 export BITBUCKET_COMMIT_SHORT=$(git log --pretty=format:'%h' -n 1)
 ```
 
+- update description
+```
+        const func = new lambda.Function(this, 'lambdaName', {
+            // whatever properties you need...
+            description: `Generated on: ${new Date().toISOString()}`,
+        });
+
+        const version = func.addVersion(new Date().toISOString());
+
+        const alias = new lambda.Alias(this, 'lambdaName-alias', {
+            aliasName: 'live',
+            version: version,
+        });
+
+        new codedeploy.LambdaDeploymentGroup(this, 'lambdaName-deployment', {
+            alias: alias,
+            deploymentConfig: codedeploy.LambdaDeploymentConfig.LINEAR_10PERCENT_EVERY_1MINUTE,
+        });
+```
