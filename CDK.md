@@ -36,7 +36,7 @@ code: aws_lambda.Code.fromEcrImage(
 ```js
   code: lambda.Code.fromBucket(bucket, process.env.RELEASE_FILE)
 ```
-```
+```sh
 RELEASE_FILE="my-function/3badf1b7.zip" cdk diff --all
 ```
 - environment when code changes like git commit SHA
@@ -50,7 +50,7 @@ const fn = new lambda.Function(this, 'MyFunction', {
   }
 })
 ```
-```
+```sh
 RELEASE_VERSION="3badf1b7" cdk diff --all
 ```
 - currentVersion
@@ -66,6 +66,14 @@ const fn = new lambda.Function(this, 'MyFunction', {
 
 fn.currentVersion
 ```
-```
+```sh
 RELEASE_VERSION="3badf1b7" cdk diff --all
 ```
+
+short git commit
+```sh
+export BITBUCKET_COMMIT_SHORT=$(echo $BITBUCKET_COMMIT | cut -c1-7)
+export BITBUCKET_COMMIT_SHORT="${BITBUCKET_COMMIT::7}"
+export BITBUCKET_COMMIT_SHORT=$(git log --pretty=format:'%h' -n 1)
+```
+
