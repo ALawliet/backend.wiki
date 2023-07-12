@@ -86,7 +86,7 @@ export BITBUCKET_COMMIT_SHORT=$(git log --pretty=format:'%h' -n 1)
 ```
 
 - update description
-```
+```js
         const func = new lambda.Function(this, 'lambdaName', {
             // whatever properties you need...
             description: `Generated on: ${new Date().toISOString()}`,
