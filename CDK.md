@@ -13,6 +13,10 @@ https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_lambda-readme.html
 - use s3.listObjectVersions and grab the first one
 - fromEcr EcrImageCodeProps
 - SSM in the codebuild
+- Read the S3 file key from environment variables
+- ! Add the code version as an env var that is passed to the Lambda function (personal favorite)
+- Pass version options to lambda.Function
+
 ```js
 code: aws_lambda.Code.fromEcrImage(
           aws_ecr.Repository.fromRepositoryName(
@@ -35,7 +39,7 @@ code: aws_lambda.Code.fromEcrImage(
 ```
 RELEASE_FILE="my-function/3badf1b7.zip" cdk diff --all
 ```
-- environment when code changes like git commit SHA (personal favorite)
+- environment when code changes like git commit SHA
 ```js
 const fn = new lambda.Function(this, 'MyFunction', {
   runtime: lambda.Runtime.NODEJS_14_X,
