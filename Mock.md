@@ -38,6 +38,7 @@ things to mock:
 - database calls
 - sending emails
 - at the boundary of a service 
+- mock the Repository and the Service interfaces, but not the http library
 
 
 things to not mock:
