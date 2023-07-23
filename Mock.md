@@ -41,3 +41,4 @@ things to not mock:
 - the class under test
 - the libraries themselves, like Connection
 - types you do not own, like EntityManager
+- Java, anything the compiler could catch on its own 
