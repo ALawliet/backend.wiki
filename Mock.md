@@ -6,6 +6,19 @@ inversion of control
 - in order to properly test a class, u need to know what class depends on
 - so you pass those dependencies into the class
   - don't create dependencies in your class, create them outside (pref with interfaces, so they can be mocked), then pass them in
+```
+I cant believe anyone has mentioned this yet :/
+
+Look up "Inversion of control"
+
+A brief summary is about taking things your code depends on created in your class and passing them in when you create the class instead.
+
+IoC is really powerful because if you want to test code, you need to control anything it depends on / calls out to.
+
+So when you are using IoC and passing your dependencies into your class, then Mockito is powerful because it provides an easy way to "mock" your dependencies and ways to control how they act.
+
+That way you can pass in mocks to your class + test code deterministically without having to manipulate the dependencies weirdly or doing the whole "fake" implementation of an interface (which essentially is what Mockito is doing, just by reflection + making up code on the fly)
+```
 
 
 things to mock:
