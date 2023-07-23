@@ -34,6 +34,7 @@ things to mock:
   - in controller -> service -> repo, when testing controller, you don't wanna test your service and repo, so mock those
 - database calls
 - sending emails
+- at the boundary of a service 
 
 
 things to not mock:
