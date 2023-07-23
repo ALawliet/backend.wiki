@@ -5,6 +5,8 @@ things to mock:
 - external calls, where u know the input and output
 - exceptions
 - interfaces 
+- a function was called n times
+- a function was called with specific args which led to specific functionality 
 
 things to not mock:
 - the class under test
