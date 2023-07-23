@@ -5,6 +5,7 @@ things to mock:
 - external calls, where u know the input and output
 - exceptions
 - interfaces 
+  - unit -> (interface) -> outside world 
 - a function was called n times
 - a function was called with specific args which led to specific functionality 
 
