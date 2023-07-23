@@ -46,3 +46,23 @@ things to not mock:
 - the libraries themselves, like Connection
 - types you do not own, like EntityManager
 - Java, anything the compiler could catch on its own 
+
+```
+Disclosure: I work at AtomicJar
+
+After trying several approaches, my current testing looks like:
+
+Use Mocks only when necessary.
+
+Prefer testing with real services using [Testcontainers](https://testcontainers.com/) (If I use Postgres in prod then I test with Postgres using Testcontainers instead of H2 in-memory db)
+
+Write Repository tests using (@)DataJpaTest, (@)DataMongoTest etc only for custom methods.
+
+Test business-logic in the service layer using plain JUnit without any Spring magic involved
+
+Write Unit tests for Controllers using (@)WebMvcTest to verify failure scenarios.
+
+Write Integration Tests using Testcontainers, TestRestTemplate/RestAssured/WebClient.
+
+Mock any external REST API calls using WireMock/MockServer.
+```
