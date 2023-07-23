@@ -9,6 +9,7 @@ things to mock:
   - public List<Customer> getAllCustomers() -> thenReturn
 - a function was called n times
 - a function was called with specific args which led to specific functionality 
+- Dog has a vet, mock vet.getMedicine() bc don't care how vet gets medicine (external db call, etc), use to unit test Dog class when different medicines are returned 
 
 things to not mock:
 - the class under test
