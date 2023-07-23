@@ -20,6 +20,9 @@ So when you are using IoC and passing your dependencies into your class, then Mo
 That way you can pass in mocks to your class + test code deterministically without having to manipulate the dependencies weirdly or doing the whole "fake" implementation of an interface (which essentially is what Mockito is doing, just by reflection + making up code on the fly)
 ```
 
+unit tests
+- only use one real object/unit, the rest needs to be mocked 
+- that way if something fails, you know it was that one unit
 
 things to mock:
 - external calls, where u know the input and output
